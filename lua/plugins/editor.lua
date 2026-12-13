@@ -11,8 +11,8 @@ return {
     },
     opts = {
       hijack_cursor = true,
-      sync_root_with_cwd = true,
-      respect_buf_cwd = true,
+      sync_root_with_cwd = false,
+      respect_buf_cwd = false,
       update_focused_file = { enable = true, update_root = false },
       view = { width = 34, side = "left" },
       renderer = {
